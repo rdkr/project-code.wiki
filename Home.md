@@ -16,4 +16,5 @@ The roadmap should be read downwards, with each row corresponding to new feature
 |6||+ persistent storage with database||||
 
 # Pull requests
-- pull requests, make sure the wiki is updated with any research and documentation and that you have good commit messages
+- make sure the wiki is updated with any research and documentation and that you have good commit messages
+- always squash and merge
