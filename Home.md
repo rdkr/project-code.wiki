@@ -6,7 +6,7 @@ Welcome to the url-shortener wiki!
 
 || application | hosting | ci/cd | testing |
 |-|-|-|-|-|
-|1|[manually created droplet, SSH by IP address, cloud-init script to add ssh keys](https://trello.com/c/2RjErksX/3-set-up-a-digital-ocean-instance)|[hello world flask app]|||
+|1|[manually created droplet, SSH by IP address, cloud-init script to add ssh keys](https://trello.com/c/2RjErksX/3-set-up-a-digital-ocean-instance)|[hello world flask app](https://trello.com/c/VKZZxsfH/4-create-a-basic-web-app-with-flask)|||
 |2|+ running docker nginx hello world|+ running in docker locally|+ python linting||||
 |3|+ accessible by domain name (web + ssh)|+ form with input to print back user input|+ build docker image on push to master|||
 |4|+ running app on docker instead of nginx|+ save URLs in mem and send redirect|||||
