@@ -1,8 +1,10 @@
-Welcome to the url-shortener wiki!
+Welcome to the Project Code wiki!
 
 * [Trello](https://trello.com/b/FC8mke6j/project-code)
 
 # Roadmap
+
+The roadmap should be read downwards, with each row corresponding to new features, and each column corresponding to the area the feature covers. As the project progresses, each cell will be assigned a relevant Trello card to be worked on.
 
 || application | hosting | ci/cd | testing |
 |-|-|-|-|-|
