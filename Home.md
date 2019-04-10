@@ -12,3 +12,6 @@ Welcome to the url-shortener wiki!
 |4|+ running app on docker instead of nginx|+ save URLs in mem and send redirect|||||
 |5|+ database||+ deploy docker image on push to master|unit tests|
 |6||+ persistent storage with database||||
+
+# Pull requests
+- pull requests, make sure the wiki is updated with any research and documentation and that you have good commit messages
