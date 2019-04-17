@@ -6,7 +6,7 @@ Welcome to the Project Code wiki!
 
 The roadmap should be read downwards, with each row corresponding to new features, and each column corresponding to the area the feature covers. As the project progresses, each cell will be assigned a relevant Trello card to be worked on.
 
-|| application | hosting | ci/cd | testing |
+|| hosting | application | ci/cd | testing |
 |-|-|-|-|-|
 |1|[manually created droplet, SSH by IP address, cloud-init script to add ssh keys](https://trello.com/c/2RjErksX/3-set-up-a-digital-ocean-instance)|[hello world flask app, requirements.txt, Makefile](https://trello.com/c/VKZZxsfH/4-create-a-basic-web-app-with-flask)|||
 |2|+ running docker nginx hello world|+ running in docker locally|+ python linting||||
