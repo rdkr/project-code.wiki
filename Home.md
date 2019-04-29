@@ -18,3 +18,5 @@ The roadmap should be read downwards, with each row corresponding to new feature
 # Pull requests
 - make sure the wiki is updated with any research and documentation and that you have good commit messages
 - always squash and merge
+- https://github.com/erlang/otp/wiki/writing-good-commit-messages
+- explain _why_
