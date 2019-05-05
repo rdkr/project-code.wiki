@@ -12,8 +12,8 @@ The roadmap should be read downwards, with each row corresponding to new feature
 |2|[+ running docker nginx hello world](https://trello.com/c/r9L4gRDi/7-install-docker-on-droplet)|[+ running in docker locally and Dockerhub build from master](https://trello.com/c/51os0Pi0/8-containerise-the-app)|[+ python linting](https://trello.com/c/JFRwYSRJ/9-add-code-and-comment-linting-for-python)||||
 |3|+ accessible by domain name (web + ssh)|+ form with input to print back user input||||
 |4|+ database on droplet|+ save URLs in mem and send redirect|||||
-|5|||+ build and deploy docker image on push to master|unit tests|
-|6||+ persistent storage with database||||
+|5||+ persistent storage with database|+ build and deploy docker image on push to master|unit tests|
+|6||||||
 
 # Pull requests
 - make sure the wiki is updated with any research and documentation and that you have good commit messages
