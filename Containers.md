@@ -5,7 +5,7 @@
 
 * This brings efficiency boosts and reduces storage/hardware costs. 
 * Containers allow for microservice architecture, where complex applications are broken down into smaller composable pieces which work together. By doing this you can isolate each part of a service and also scale these parts up as needed rather than scaling the whole thing which may not be needed.
-* A Common tool for creating and working with containers is Docker.
+* A common tool for creating and working with containers is Docker.
 
 ## Pros & Cons of using Containers
 | Pros:                                                                                       | Cons:                                                                   |
