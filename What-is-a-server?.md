@@ -1,6 +1,3 @@
-# Servers:
-
-
 ## How do servers work?
 * On a base level, the server is what the website runs on. It manages the request from the incoming user (client), manages the website actions, and sends the information back to the user. 
 
