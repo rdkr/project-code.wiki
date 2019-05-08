@@ -1,4 +1,4 @@
-# Servers & Digital Ocean:
+# Servers:
 
 
 ## How do servers work?
