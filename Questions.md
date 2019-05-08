@@ -4,7 +4,19 @@ Link each question to a Trello ticket and add your name to each question you add
 
 To be mostly filled in by Neel. Questions which Jon and Govind should be able to answer.
 
-* ...
+### concepts
+* what is a server? what servers have we seen so far on this project?
+* what is a VM? where have we used VMs on the project?
+* what is an IP address? what is special about `127.0.0.1` and `0.0.0.0` and how have we used them on this project?
+
+### tools
+* what is `ssh`? how does the keypair work?
+* what is `git`? why is it important? how is it different to GitHub?
+* what is `make`? what are the benefits of it? what are some alternatives?
+* what is Docker? what are the benefits of it? what are some alternatives?
+
+### best practice
+* what makes a good pull request?
 
 ## WHAT IS NOT KNOWN
 
