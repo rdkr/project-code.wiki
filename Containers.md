@@ -1,4 +1,4 @@
-# What is a Linux Container
+## What is a Linux Container
 * Linux containers are similar to virtual machines, however are not full independent machines. 
 
 * Instead they are isolated processes that shared the same Linux kernel as the host operating system as well as libraries and files needed for execution. 
