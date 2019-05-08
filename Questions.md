@@ -1,5 +1,3 @@
-Link each question to a Trello ticket and add your name to each question you add.
-
 ## WHAT SHOULD BE KNOWN
 
 To be mostly filled in by Neel. Questions which Jon and Govind should be able to answer.
@@ -21,6 +19,8 @@ To be mostly filled in by Neel. Questions which Jon and Govind should be able to
 ## WHAT IS NOT KNOWN
 
 To be mostly filled in by Jon and Govind, for discussion with the group.
+
+Link each question to a Trello ticket (if relevant) and add your name to each question you add.
 
 * ...
 
