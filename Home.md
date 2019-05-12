@@ -4,7 +4,7 @@ Welcome to the Project Code wiki!
 
 # Roadmap
 
-The roadmap should be read downwards, with each row corresponding to new features, and each column corresponding to the area the feature covers. As the project progresses, each cell will be assigned a relevant Trello card to be worked on.
+The roadmap should be read downwards, with each column corresponding to areas of work, and each row corresponding to new features which are dependent on features in a higher row. Each cell contains one or more items which will be linked to a relevant Trello card once it has been planned.
 
 || hosting | application | ci/cd | testing |
 |-|-|-|-|-|
