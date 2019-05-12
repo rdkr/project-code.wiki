@@ -15,14 +15,13 @@ The roadmap should be read downwards, with each row corresponding to new feature
 |5||+ persistent storage with database|+ build and deploy docker image on push to master|unit tests|
 |6||||||
 
+# Roles
+
+* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged. responsible for maintaining the README and wiki home page with project details.
+* developer - responsible for implementing and documenting the work described in tickets. should review all pull requests before they are merged. responsible for maintaining the README and Knowledge Base with technical details.
+
 # Pull requests
 - make sure the wiki is updated with any research and documentation and that you have good commit messages
 - always squash and merge
 - https://github.com/erlang/otp/wiki/writing-good-commit-messages
 - explain _why_
-
-
-# Roles
-
-* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged. responsible for maintaining the README and wiki home page with project details.
-* developer - responsible for implementing and documenting the work described in tickets. should review all pull requests before they are merged. responsible for maintaining the README and Knowledge Base with technical details.
