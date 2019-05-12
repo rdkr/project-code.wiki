@@ -20,3 +20,9 @@ The roadmap should be read downwards, with each row corresponding to new feature
 - always squash and merge
 - https://github.com/erlang/otp/wiki/writing-good-commit-messages
 - explain _why_
+
+
+# Roles
+
+* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged.
+* developer - responsible for implementing the work described in tickets. should review all pull requests before they are merged.
