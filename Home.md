@@ -24,5 +24,5 @@ The roadmap should be read downwards, with each row corresponding to new feature
 
 # Roles
 
-* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged.
-* developer - responsible for implementing the work described in tickets. should review all pull requests before they are merged.
+* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged. responsible for maintaining the README and wiki home page with project details.
+* developer - responsible for implementing and documenting the work described in tickets. should review all pull requests before they are merged. responsible for maintaining the README and Knowledge Base with technical details.
