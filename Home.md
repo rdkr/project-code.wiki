@@ -9,7 +9,7 @@ The roadmap should be read downwards, with each column corresponding to areas of
 || hosting | application | ci/cd | testing |
 |-|-|-|-|-|
 |1|[manually created droplet, SSH by IP address, cloud-init script to add ssh keys](https://trello.com/c/2RjErksX/)|[hello world flask app, requirements.txt, Makefile](https://trello.com/c/VKZZxsfH/)|||
-|2|[+ running docker nginx hello world](https://trello.com/c/r9L4gRDi/)|[+ running in docker locally and Dockerhub build from master](https://trello.com/c/51os0Pi0/), [+ parameterise flask config in Makefile](https://trello.com/c/ZDykUAjF/)|[+ python linting](https://trello.com/c/JFRwYSRJ/)||||
+|2|[+ running docker nginx hello world](https://trello.com/c/r9L4gRDi/)|[+ running in docker locally](https://trello.com/c/51os0Pi0/), [+ parameterise flask config in Makefile](https://trello.com/c/ZDykUAjF/)|[+ python linting](https://trello.com/c/JFRwYSRJ/)||||
 |3|[+ accessible by domain name (web + ssh)](https://trello.com/c/QBwXKxEN/)|[+ form with input to print back user input](https://trello.com/c/lpEDHy5r/https://trello.com/c/lpEDHy5r/)|+ merge request bot runs linting|||
 |4|+ database on droplet|+ save URLs in cache and send redirect|||||
 |5||+ persistent storage with database|+ build and deploy docker image on push to master|unit tests|
