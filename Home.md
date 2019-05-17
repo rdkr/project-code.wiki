@@ -17,8 +17,8 @@ The roadmap should be read downwards, with each column corresponding to areas of
 
 # Roles
 
-* tech lead - responsible for the roadmap and the creation of tickets for each item. must approve all pull requests before they can be merged. responsible for maintaining the README and wiki home page with project details.
-* developer - responsible for implementing and documenting the work described in tickets. should review all pull requests before they are merged. responsible for maintaining the README and Knowledge Base with technical details.
+* Tech lead (Neel) - responsible for the roadmap and the creation of tickets for each item. Must approve all pull requests before they can be merged. Responsible for maintaining the README and wiki home page with project details.
+* Developers (Jon and Govind) - responsible for implementing and documenting the work described in tickets. Should review all pull requests before they are merged. Responsible for maintaining the README and wiki with technical details.
 
 # Pull requests
 - make sure the wiki is updated with any research and documentation and that you have good commit messages
