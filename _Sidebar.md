@@ -12,6 +12,7 @@
     * [Flask](Flask)
     * [Docker](Docker)
     * [Digital Ocean](Digital-Ocean)
+    * [Make files](make-files)
 
 * [How-to guides](How-to-guides)
     * [Using git](using-git)
