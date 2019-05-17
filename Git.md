@@ -1,2 +1,2 @@
 [Place holder]
-Info about git
+what is git? why is it important? how is it different to GitHub?
