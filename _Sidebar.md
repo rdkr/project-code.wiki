@@ -8,6 +8,7 @@
     * [Virtual Machines](vm)
     * [Exit codes](exit-codes)
     * [SSH](SSH)
+    * [DNS](DNS)
 
 * [Tools](Tools)
     * [Python](Python)
