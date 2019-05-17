@@ -1,0 +1,1 @@
+what is an exit code? where do they come from? what are the possible values? what do they mean? how can we check the previous exit code? how have we encountered them on the project?
