@@ -21,6 +21,6 @@
 * [How-to guides](How-to-guides)
     * [Using Git](Using-Git)
     * [Using Digital Ocean](using-digital-ocean)
-    * [Using the Make FIle](using-make-file)
+    * [Using the Make File](using-make-file)
 
 
