@@ -5,6 +5,7 @@
     * [What is a server?](What-is-a-server)
     * [Server Information](Server-Information)
     * [Containers](Containers)
+    * [Virtual Machines](vm)
 
 * [Tools](Tools)
     * [Python](Python)
