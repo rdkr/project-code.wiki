@@ -6,6 +6,7 @@
     * [Server Information](Server-Information)
     * [Containers](Containers)
     * [Virtual Machines](vm)
+    * [Exit codes](exit-codes)
 
 * [Tools](Tools)
     * [Python](Python)
