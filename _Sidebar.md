@@ -15,10 +15,11 @@
     * [Flask](Flask)
     * [Docker](Docker)
     * [Digital Ocean](Digital-Ocean)
-    * [Make files](make-files)
+    * [Make file](Make-File)
 
 * [How-to guides](How-to-guides)
-    * [Using git](using-git)
+    * [Using Git](Using-Git)
     * [Using Digital Ocean](using-digital-ocean)
+    * [Using the Make FIle](using-make-file)
 
 
