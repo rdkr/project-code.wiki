@@ -1,6 +1,20 @@
 * [Home](Home)
     * [Questions](Questions)
-* _Knowledge base_
+
+* [Knowledge base](Knowledge-Base)
     * [What is a server?](What-is-a-server)
     * [Server Information](Server-Information)
     * [Containers](Containers)
+
+* [Tools](Tools)
+    * [Python](Python)
+    * [Git](Git)
+    * [Flask](Flask)
+    * [Docker](Docker)
+    * [Digital Ocean](Digital-Ocean)
+
+* [How-to guides](How-to-guides)
+    * [Using git](using-git)
+    * [Using Digital Ocean](using-digital-ocean)
+
+
