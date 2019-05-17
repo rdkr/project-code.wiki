@@ -16,6 +16,7 @@
     * [Docker](Docker)
     * [Digital Ocean](Digital-Ocean)
     * [Make file](Make-File)
+    * [Nginx](Nginx)
 
 * [How-to guides](How-to-guides)
     * [Using Git](Using-Git)
