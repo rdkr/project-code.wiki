@@ -8,6 +8,7 @@ To be mostly filled in by Neel. Questions which Jon and Govind should be able to
 * what is an IP address? what is special about `127.0.0.1` and `0.0.0.0` and how have we used them on this project?
 * what is a port? why are some special? how have we seen this so far?
 * what is an exit code? where do they come from? what are the possible values? what do they mean? how can we check the previous exit code? how have we encountered them on the project?
+* what is an environment variable? how can we set them? where have we used them? what is their purpose?
 
 ### tools
 * what is `ssh`? how does the keypair work?
