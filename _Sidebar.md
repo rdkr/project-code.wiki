@@ -11,7 +11,7 @@
     * [DNS](DNS)
 
 * [Tools](Tools)
-    * [Python](Python)
+    * [Pylint & Pydocstyle](pylint-pydocstyle)
     * [Git](Git)
     * [Flask](Flask)
     * [Docker](Docker)
