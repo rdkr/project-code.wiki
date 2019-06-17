@@ -6,4 +6,4 @@ Lint, or a linter, is a tool that analyzes source code to flag programming error
 
 Pylint and Pydocstyle will display a messages after analyzes the code, the messages are classified under various categories such as errors and warnings. Pylint gives the code an overall mark, based on the number and severity of the warnings and errors. However Pylint and Pydocstyle should not be taken as gospel and they may warn you about things that you have conscientiously done. 
 
-The big advantage with Pylint is that it is highly configurable, within this project we have modified the pylintrc file to customize which errors or conventions are important to us. In particular we have set Pylint to ignore upper case PEP8 constant rule, as per rdkr's preference.
+The big advantage with Pylint is that it is highly configurable. Within this project we have modified the pylintrc file to customize which errors or conventions are important to us. In particular we have set Pylint to ignore upper case PEP8 constant rule, as per rdkr's preference.
